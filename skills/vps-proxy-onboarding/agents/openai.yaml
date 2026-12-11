@@ -1,0 +1,4 @@
+interface:
+  display_name: "VPS 防火墙与节点部署"
+  short_description: "核对 SSH 身份，按主机角色配置防火墙，用原生内核部署和验收代理节点"
+  default_prompt: "使用 $vps-proxy-onboarding 核对主机角色和现役路径，按我的范围部署原生服务、配置防火墙并验证业务。"
