@@ -1,0 +1,7 @@
+interface:
+  display_name: "Generated Config Sync"
+  short_description: "Coordinate affected generators and publication."
+  default_prompt: "Use $proxy-generated-config-sync to update the affected writer scope and verify its outputs."
+
+policy:
+  allow_implicit_invocation: true
