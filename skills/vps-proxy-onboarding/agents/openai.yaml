@@ -1,0 +1,4 @@
+interface:
+  display_name: "VPS 开荒与标准化配置"
+  short_description: "按角色核对 VPS 配置差异、SSH、网络与防火墙，部署并验收所需服务"
+  default_prompt: "使用 $vps-proxy-onboarding 按角色核对 VPS 标准化配置与现场差异，在我的授权范围内补齐缺项并验证实际业务和恢复方式。"
